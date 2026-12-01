@@ -16,10 +16,10 @@
     "access": "public"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.6"
+    "@biomejs/biome": "2.6.9"
   },
   "peerDependencies": {
-    "@biomejs/biome": "^2.6.6"
+    "@biomejs/biome": "^2.6.9"
   },
   "exports": {
     ".": "./biome.json"

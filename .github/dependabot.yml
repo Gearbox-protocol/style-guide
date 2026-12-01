@@ -14,7 +14,7 @@ updates:
       prefix: ci
 
   - package-ecosystem: npm
-    directory: /packages/biome-config
+    directory: /
     schedule:
       interval: weekly
     cooldown:
